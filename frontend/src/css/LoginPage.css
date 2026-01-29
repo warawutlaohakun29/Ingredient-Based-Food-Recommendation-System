@@ -1,0 +1,98 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Make the container take up the full viewport height */
+    background-color: #f8f9fa; /* Light background color */
+}
+
+.login-form {
+    width: 400px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-form h2 {
+    margin-bottom: 25px;
+    color: #343a40;
+    font-size: 2rem;
+}
+
+.login-form form {
+    text-align: left;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #343a40;
+    text-align: left;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    box-sizing: border-box; /* Ensures padding is included in the element's total width */
+    font-size: 1rem;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: #007bff; /* Highlight border on focus */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Add a subtle shadow on focus */
+}
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.login-form button:hover {
+    background-color: #0056b3;
+}
+
+.login-form .error-message {
+    color: #dc3545;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+.password-input-container {
+    position: relative;
+    width: 100%;
+}
+
+.password-input-container input {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 38px; /* Adjusted to account for the label */
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+}
+
+.password-toggle:hover {
+    color: #000;
+}
+
+/* Username container doesn't need special positioning since we're displaying all labels as block elements */

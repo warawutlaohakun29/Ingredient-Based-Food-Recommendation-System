@@ -1,0 +1,179 @@
+/* General Styles */
+.p-4 {
+    padding: 1.5rem;
+  }
+  
+  .text-xl {
+    font-size: 1.25rem;
+  }
+  
+  .font-bold {
+    font-weight: bold;
+  }
+  
+  .mb-4 {
+    margin-bottom: 1.5rem;
+  }
+  
+  /* Search Content */
+  .search-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+  }
+  
+  .search-content input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    margin-right: 10px;
+    width: 200px;
+  }
+  
+  .search-content .option {
+    display: flex;
+    align-items: center;
+  }
+  
+  .search-content .option h3 {
+    margin-right: 10px;
+    font-size: 1rem;
+  }
+  
+  .search-content .option select {
+    padding: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+  }
+  
+  /* Buttons */
+  .add-button,
+  .edit-button,
+  .delete-button {
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .add-button-container {
+    display: flex;
+    justify-content: flex-end; /* Aligns content to the right */
+    margin-bottom: 10px; /* Adds some space below the button */
+  }
+
+  .add-button {
+    /* Your existing styles for the add button */
+    justify-content: flex-end;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    background-color: #28a745;
+  }
+  
+  .add-button:hover {
+    background-color: #218838;
+  }
+  
+  .edit-button {
+    background-color: #007bff;
+  }
+  
+  .edit-button:hover {
+    background-color: #0056b3;
+  }
+  
+  .delete-button {
+    background-color: #dc3545;
+  }
+  
+  .delete-button:hover {
+    background-color: #c82333;
+  }
+  
+  /* Table */
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .table th,
+  .table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+  }
+  
+  .table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+  }
+  
+  .table tbody tr:hover {
+    background-color: #f8f9fa;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  
+  /* Food Detail Modal */
+  .food-name-button {
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    padding: 0;
+    font-size: inherit;
+    font-family: inherit;
+    text-decoration: none;
+  }
+  
+  .food-name-button:hover {
+    text-decoration: underline;
+  }
+
+  .buttonApprova {
+    background-color: #007bff; /* Blue */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin: 2px; /* Add some spacing between buttons */
+  }
+  
+  .buttonApprova:hover {
+    background-color: #0056b3; /* Darker Blue */
+  }
+  
+  .buttonApprova[disabled] {
+    background-color: #ccc; /* Gray */
+    cursor: not-allowed;
+  }
+
+  .buttonWithdrawApproval {
+    background-color: #dc3545; /* Red */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin: 2px; /* Add some spacing between buttons */
+  }
+
+  .buttonWithdrawApproval:hover {
+    background-color: #c82333; /* Darker Red */
+  }
+  

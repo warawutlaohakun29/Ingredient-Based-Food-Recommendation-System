@@ -1,0 +1,113 @@
+/* CSS สำหรับ Modal */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    left: 50%; /* เลื่อนไปตรงกลาง */
+    transform: translateX(-50%); /* จัดกึ่งกลางแนวนอน */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    height: 90vh;
+    width: 90rem;
+    overflow-y: auto;
+    transition: opacity 0.3s ease; /* เพิ่ม transition */
+}
+
+.modal-content {
+    background-color: white;
+    padding: 2rem; /* เพิ่มระยะ padding */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* เพิ่มเงา */
+    max-height: 90%; /* กำหนดความสูงสูงสุด */
+    width: 90%; /* ปรับขนาดให้พอดีกับ modal-overlay */
+    max-width: 38rem; /* กำหนดความกว้างสูงสุด */
+    overflow-y: auto; /* เพิ่ม scrollbar ถ้าเนื้อหาล้น */
+}
+
+.modal-title {
+    font-size: 1.5rem; /* เพิ่มขนาดตัวอักษร */
+    font-weight: 600; /* ปรับความหนาตัวอักษร */
+    margin-bottom: 1.5rem; /* เพิ่มระยะห่าง */
+}
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem; /* เพิ่มระยะห่าง */
+}
+
+.modal-label {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.modal-input {
+    width: 100%;
+    padding: 0.75rem; /* เพิ่มขนาด padding */
+    border: 1px solid #d1d5db;
+    border-radius: 6px; /* ปรับขอบโค้ง */
+    font-size: 1rem;
+}
+
+.modal-buttons {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.modal-save-button,
+.modal-cancel-button {
+    padding: 0.75rem 1.5rem; /* เพิ่มขนาด padding */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.modal-save-button {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.modal-cancel-button {
+    background-color: #d1d5db;
+    color: #374151;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .modal-overlay {
+        width: 90%;
+    }
+
+    .modal-content {
+        width: 95%;
+    }
+}
+
+.close-button {
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    top: 20px; /* หรือ bottom: 20px; */
+    right: 370px;
+    transform: translate(370px);
+    font-size: 1rem;
+  }
+  
+  .close-button:hover {
+    background-color: darkred; /* สีแดงเข้มขึ้นเมื่อ hover */
+  }
+  
+  .close-button:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5); /* เพิ่มเงาเมื่อ focus */
+  }

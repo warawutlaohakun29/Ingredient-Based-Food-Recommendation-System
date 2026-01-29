@@ -1,0 +1,160 @@
+.search-page {
+  display: flex;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.filters {
+  width: 250px;
+  margin-right: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.filters h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 1.2em;
+}
+
+.filters label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.filters input[type="checkbox"],
+.filters input[type="radio"] {
+  margin-right: 5px;
+  width: 14px; /* Adjust as needed */
+  height: 14px; /* Adjust as needed */
+}
+
+.filters hr {
+  border: none;
+  border-bottom: 1px solid #ddd;
+  margin: 15px 0;
+}
+.option-select{
+  width: 80%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  font-size: 1em; /* Adjust font size as needed */
+  color: #333; /* Adjust text color as needed */
+  background-color: #fff; /* Adjust background color as needed */
+}
+
+main {
+  flex: 1;
+}
+
+main ul {
+  list-style: none;
+  padding: 0;
+}
+
+main li {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background-color: white;
+}
+
+main li img {
+  width: 40px; /* Reduced width */
+  height: 40px; /* Reduced height */
+  margin-right: 10px; /* Adjusted margin */
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+main li a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+}
+
+main li a:hover {
+  text-decoration: underline;
+}
+
+main li button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #dc3545;
+  font-size: 1.2em;
+  margin-left: 10px;
+}
+
+main li button:hover {
+  color: #c82333;
+}
+
+.remove-ingredient {
+  color: #dc3545;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.remove-ingredient:hover {
+  color: #c82333;
+}
+
+.search-content {
+  text-align: center;
+  padding: 10px;
+}
+
+.search-content-input {
+  padding: 10px;
+  background-color: #f9f9f9;
+  border: 1px solid #ffffff;
+  border-radius: 5px;
+  width: 100px; /* Adjust as needed */
+  max-width: 500px;
+  right: 50%;
+  transform: translate(50%);
+}
+
+.optionSort {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+.h3 {
+  font-size: 1.1em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.hr {
+  border: none;
+  border-bottom: 1px solid #ddd;
+  margin: 15px 0;
+}
+
+.styled-image {
+  width: 40px; /* Reduced width */
+  height: 40px; /* Reduced height */
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.select {
+  width: 80%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}

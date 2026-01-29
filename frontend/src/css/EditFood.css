@@ -1,0 +1,196 @@
+.food-detail {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+  }
+  
+  .food-detail h2 {
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .food-detail input[type="text"]{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+  }
+
+  .food-detail-textarea {
+    width: 100%; /* ความกว้างของ textarea */
+    height: 550px; /* ความสูงของ textarea */
+    padding: 10px; /* ช่องว่างภายใน textarea */
+    font-size: 16px; /* ขนาดตัวอักษร */
+    font-family: Arial, sans-serif; /* ฟอนต์ */
+    border: 1px solid #ccc; /* เส้นขอบ */
+    border-radius: 5px; /* มุมโค้งของขอบ */
+    resize: vertical; /* อนุญาตให้ปรับขนาดแนวตั้งได้ */
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1); /* เงาด้านใน */
+    outline: none; /* ลบเส้นขอบเมื่อคลิก */
+  }
+  
+  .food-detail-textarea:focus {
+    border-color: #66afe9; /* สีขอบเมื่อ focus */
+    box-shadow: 0 0 8px rgba(102, 175, 233, 0.6); /* เงาเมื่อ focus */
+  }
+  
+  .food-detail .image-upload {
+    margin-bottom: 15px;
+  }
+  
+  .food-detail .custom-file-upload {
+    border: 1px solid #ccc;
+    display: inline-block;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #eee;
+  }
+  
+  .food-detail input[type="file"] {
+    display: none;
+  }
+  
+  .food-detail .food-image {
+    max-width: 200px;
+    max-height: 200px;
+    margin-top: 10px;
+    border-radius: 5px;
+    object-fit: cover;
+  }
+  
+  .food-detail ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .food-detail li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .food-detail li input[type="text"],
+  .food-detail li input[type="number"] {
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-right: 10px;
+    width: 90%;
+    box-sizing: border-box;
+  }
+  
+  .food-detail li .remove-ingredient {
+    color: #d32f2f;
+    cursor: pointer;
+    font-size: 1.2em;
+  }
+  
+  .food-detail li .remove-ingredient:hover {
+    color: #b71c1c;
+  }
+  
+  .add-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+  
+    .add-button:hover {
+    background-color: #388E3C;
+  }
+  
+  .food-detail div label {
+    display: inline-block;
+    margin-right: 10px;
+    color: #555;
+  }
+  
+  .food-detail div input[type="checkbox"] {
+    margin-right: 5px;
+    width: 14px; /* Adjust as needed */
+    height: 14px; /* Adjust as needed */
+    transform: scale(1.5); /* Adjust as needed */
+  }
+  
+  .food-detail-buttons {
+    display: flex;
+    justify-content: space-around; /* Distribute items evenly */
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  .food-detail-buttons-save {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+  }
+  
+  .food-detail-buttons-save:hover {
+    background-color: #0056b3;
+  }
+  
+  .food-detail-buttons-delete {
+    background-color: #d32f2f;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+  }
+  
+  .food-detail-buttons-delete:hover {
+    background-color: #b71c1c;
+  }
+
+  .ingredient-headers {
+    display: flex;
+    justify-content: space-between; /* Distribute space evenly */
+    margin-bottom: 10px;
+  }
+  
+  /* Style for each header */
+  .ingredient-header {
+    width: 30%; /* Adjust as needed */
+    text-align: center; /* Center the text within each header */
+    font-weight: bold;
+    color: #555;
+  }
+  
+  .line {
+    border: none;
+    border-bottom: 2px solid #000000;
+    margin: 15px 0;
+}
+
+/* Optional: If you want *all* hr tags to be dashed */
+.Dottedline {
+    border-bottom: 1px dashed #000; /* Change color as needed */
+    margin: 10px 0; /* Adjust margin as needed */
+    width: 100%; /* Make sure it spans the container */
+    border-top: none; /* remove default hr border */
+}
+
+.admin-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px; 
+}

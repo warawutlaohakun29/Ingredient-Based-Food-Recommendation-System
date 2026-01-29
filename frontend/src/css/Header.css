@@ -1,0 +1,59 @@
+.header {
+  background-color: #333;
+  color: white;
+  padding: 1rem 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between; /* Distribute space between items */
+  align-items: center; /* Vertically align items */
+  padding: 0 20px; /* Add some padding on the sides */
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 20px; /* Adjust the spacing between items */
+  right: 500px;
+  transform: translate(500px);
+  flex: 1; /* Allow nav list to grow and take up space */
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background-color: #555;
+}
+
+.logout-button {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 30px;
+  width: 100px;
+}
+
+.logout-button:hover {
+  background-color: #b71c1c;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Push content to the right */
+  list-style: none;
+}

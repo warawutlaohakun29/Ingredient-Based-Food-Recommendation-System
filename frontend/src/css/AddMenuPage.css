@@ -1,0 +1,190 @@
+.food-detail {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.food-detail h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.food-detail input[type="text"]{
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+.food-detail textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  height: 250px;
+}
+
+
+
+.food-detail .image-upload {
+  margin-bottom: 15px;
+}
+
+.food-detail .custom-file-upload {
+  border: 1px solid #ccc;
+  display: inline-block;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: #eee;
+}
+
+.food-detail input[type="file"] {
+  display: none;
+}
+
+.food-detail .food-image {
+  max-width: 200px;
+  max-height: 200px;
+  margin-top: 10px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.food-detail ul {
+  list-style: none;
+  padding: 0;
+}
+
+.food-detail li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  margin-right: 20px;
+}
+
+.food-detail li input[type="text"],
+.food-detail li input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+.food-detail li .remove-ingredient {
+  color: #d32f2f;
+  cursor: pointer;
+  font-size: 1.2em;
+}
+
+.food-detail li .remove-ingredient:hover {
+  color: #b71c1c;
+}
+
+.food-detail .add-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  margin-top: 10px;
+  right: 600px;
+  transform: translate(600px);
+}
+
+.food-detail .add-button:hover {
+  background-color: #388E3C;
+}
+
+.food-detail div label {
+  display: inline-block;
+  margin-right: 10px;
+  color: #555;
+}
+
+.food-detail div input[type="checkbox"] {
+  margin-right: 5px;
+  width: 14px; /* Adjust as needed */
+  height: 14px; /* Adjust as needed */
+  transform: scale(1.5); /* Adjust as needed */
+}
+
+.food-detail-savr {
+  display: flex;
+  justify-content: center; /* Center the content horizontally */
+  align-items: center; /* Center the content vertically */
+  margin-top: 20px;
+}
+
+.food-detail-savr button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.food-detail-savr button:hover {
+  background-color: #0056b3;
+}
+
+.ingredient-headers {
+  display: flex;
+  justify-content: space-between; /* Distribute space evenly */
+  margin-bottom: 10px;
+}
+
+/* Style for each header */
+.ingredient-header {
+  width: 30%; /* Adjust as needed */
+  text-align: center; /* Center the text within each header */
+  font-weight: bold;
+  color: #555;
+}
+
+/* Style for the ingredient list */
+.food-detail ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Style for each ingredient list item */
+.food-detail li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  justify-content: space-between; /* Align items along the line */
+}
+
+/* Style for ingredient input fields */
+.food-detail li input[type="text"],
+.food-detail li input[type="number"] {
+  padding: 6px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 30%; /* Adjust as needed */
+  box-sizing: border-box;
+}
+
+/* Style for the remove ingredient button */
+.food-detail li .remove-ingredient {
+  color: #d32f2f;
+  cursor: pointer;
+  font-size: 1.2em;
+}
+
+.food-detail li .remove-ingredient:hover {
+  color: #b71c1c;
+}
